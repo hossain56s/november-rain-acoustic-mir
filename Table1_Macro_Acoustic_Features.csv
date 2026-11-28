@@ -1,0 +1,6 @@
+Segment,Duration (s),Mean RMS,Peak RMS,Dynamic Range (dB),Spectral Centroid (Hz),Spectral Bandwidth (Hz),Zero Crossing Rate,Harmonic-to-Percussive Ratio,Effective Tempo (BPM)
+Seg 1: Piano Intro & Verse 1,96.0,0.0845,0.3198,10.81,1574.79,2175.76,0.0361,3.1,76.0
+Seg 2: Orchestral Entry,139.0,0.1688,0.4147,7.23,2344.32,2935.47,0.0529,2.24,78.3
+Seg 3: Churchyard Solo & Interlude,101.0,0.1839,0.4053,5.34,2298.09,2639.8,0.0606,2.66,79.51
+Seg 4: Symphonic Build-up,69.0,0.1916,0.3659,6.33,2277.6,2810.34,0.0535,2.08,80.75
+Seg 5: Cathartic Outro,126.12,0.1782,0.4073,18.87,2721.47,3004.23,0.073,2.15,90.67
